@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    text-align: center;
+}
+
+header {
+    background-color: #173b68;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    background-color: #222;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color: #3498db;
+    border-radius: 5px;
+}
+
+section {
+    padding: 25px;
+}
+
+.course {
+    display: inline-block;
+    background-color: white;
+    border: 2px solid #173b68;
+    padding: 20px;
+    margin: 10px;
+    width: 180px;
+    border-radius: 10px;
+}
+
+.course:hover {
+    background-color: #dceeff;
+}
+
+footer {
+    background-color: #173b68;
+    color: white;
+    padding: 15px;
+}
